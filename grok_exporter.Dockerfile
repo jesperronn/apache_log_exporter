@@ -6,7 +6,7 @@
 #############################
 # Multi-Stage Build
 
-FROM golang:stretch as builder
+FROM golang:1.27.5-bookworm AS builder
 ENV GITHUB_REPOSITORY=github.com/fstab/grok_exporter
 
 # Install system deps
